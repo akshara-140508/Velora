@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VELORA | Luxury Home Decor</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="main-header">
+
+    <div class="logo">
+        <a href="index.html">VELORA</a>
+    </div>
+
+    <nav class="navigation">
+        <a href="index.html">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#collections">Collections</a>
+        <a href="#about">About</a>
+        <a href="orders.html">My Orders</a>
+    </nav>
+
+    <div class="header-actions">
+        <button class="icon-button" aria-label="Search"
+            onclick="
+                document.getElementById('shop').scrollIntoView({behavior: 'smooth'});
+                setTimeout(function() {
+                    document.getElementById('productSearch').focus();
+                }, 500);
+            ">
+            <span>&#9906;</span>
+        </button>
+
+        <button
+            class="icon-button"
+            aria-label="Wishlist"
+            onclick="document.getElementById('wishlist').scrollIntoView({behavior: 'smooth'})">
+
+            <span>&#9825;</span>
+
+            <span class="wishlist-count" id="wishlistCount">0</span>
+
+        </button>
+
+        <button class="icon-button" aria-label="Shopping cart"
+            onclick="document.getElementById('cart').scrollIntoView({behavior: 'smooth'})">
+            <span>&#128717;</span>
+            <span class="cart-count" id="cartCount">0</span>
+        </button>
+    </div>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <p class="hero-subtitle">
+            THE ART OF BEAUTIFUL LIVING
+        </p>
+
+        <h2>
+            Make Your Space
+            <br>
+            Feel Like Home.
+        </h2>
+
+        <p class="hero-description">
+            Discover thoughtfully selected home decor
+            that brings comfort, elegance and personality
+            into every corner of your home.
+        </p>
+
+        <a href="#shop" class="hero-button">
+            Explore Collection
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FEATURED CATEGORIES SECTION -->
+
+<section class="categories" id="collections">
+
+    <div class="section-heading">
+
+        <p class="section-subtitle">
+            EXPLORE VELORA
+        </p>
+
+        <h2>Shop By Category</h2>
+
+        <p>
+            Find the perfect pieces to make your
+            space uniquely yours.
+        </p>
+
+    </div>
+
+    <div class="category-grid">
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600"
+                 alt="Modern living room furniture">
+            <h3>Furniture</h3>
+            <a href="#shop">Explore</a>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600"
+                 alt="Elegant home lighting">
+            <h3>Lighting</h3>
+            <a href="#shop">Explore</a>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600"
+                 alt="Beautiful home decor">
+            <h3>Decor</h3>
+            <a href="#shop">Explore</a>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600"
+                 alt="Elegant soft furnishings">
+            <h3>Soft Furnishings</h3>
+            <a href="#shop">Explore</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SHOP SECTION -->
+
+<section class="shop-section" id="shop">
+
+    <div class="section-heading">
+
+        <p class="section-subtitle">
+            CURATED FOR YOUR HOME
+        </p>
+
+        <h2>Our Collection</h2>
+
+        <p>
+            Discover timeless pieces designed
+            to make everyday living beautiful.
+        </p>
+
+    </div>
+
+    <!-- PRODUCT SEARCH -->
+
+    <div class="shop-controls">
+
+        <input
+            type="search"
+            id="productSearch"
+            placeholder="Search products..."
+            aria-label="Search products">
+
+    </div>
+
+    <!-- CATEGORY FILTERS -->
+
+    <div class="product-filters">
+
+        <button class="filter-btn active" data-category="All">
+            All
+        </button>
+
+        <button class="filter-btn" data-category="Furniture">
+            Furniture
+        </button>
+
+        <button class="filter-btn" data-category="Lighting">
+            Lighting
+        </button>
+
+        <button class="filter-btn" data-category="Decor">
+            Decor
+        </button>
+
+        <button class="filter-btn" data-category="Soft Furnishings">
+            Soft Furnishings
+        </button>
+
+    </div>
+
+    <!-- PRODUCTS WILL APPEAR HERE -->
+
+    <div class="product-grid" id="productGrid">
+
+    </div>
+
+    <p id="noProductsMessage" hidden>
+        No products found. Try another search.
+    </p>
+
+</section>
+
+<!-- SHOPPING CART SECTION -->
+
+<section class="cart-section" id="cart">
+
+    <div class="section-heading">
+
+        <p class="section-subtitle">
+            YOUR SELECTED ITEMS
+        </p>
+
+        <h2>Shopping Cart</h2>
+
+        <p>Review your favourite pieces before checkout.</p>
+
+    </div>
+
+    <div class="cart-container">
+
+        <div id="cartItems">
+
+            <!-- Cart products will appear here -->
+
+        </div>
+
+        <div class="cart-summary">
+
+            <h3>Order Summary</h3>
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">₹0</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Delivery</span>
+                <span id="deliveryCharge">₹0</span>
+            </div>
+
+            <div class="summary-row total-row">
+                <span>Total</span>
+                <span id="cartTotal">₹0</span>
+            </div>
+
+            <button
+                id="checkoutButton"
+                onclick="window.location.href='checkout.html'">
+
+                Proceed to Checkout
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="wishlist-section" id="wishlist">
+    <div class="section-heading">
+        <p class="section-subtitle">YOUR FAVOURITES</p>
+        <h2>Your Wishlist</h2>
+        <p>Products you have saved for later.</p>
+    </div>
+
+    <div class="product-grid" id="wishlistGrid"></div>
+
+    <p id="emptyWishlist">
+        Your wishlist is empty.
+    </p>
+</section>
+
+<!-- ABOUT VELORA SECTION -->
+
+<section class="about-section" id="about">
+
+    <div class="about-image">
+        <img
+            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900"
+            alt="Elegant and comfortable home interior">
+    </div>
+
+    <div class="about-content">
+
+        <p class="section-subtitle">OUR STORY</p>
+
+        <h2>Creating Spaces That Feel Like Home</h2>
+
+        <p>
+            At VELORA, we believe that a beautiful home
+            is more than just furniture and decoration.
+            It is a reflection of your personality,
+            comfort and lifestyle.
+        </p>
+
+        <p>
+            Our collection brings together timeless
+            designs and thoughtful details to help
+            transform ordinary spaces into meaningful
+            living experiences.
+        </p>
+
+        <a href="#shop" class="about-button">
+            Discover Our Collection
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER SECTION -->
+
+<footer class="velora-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2>VELORA</h2>
+            <p>
+                The art of beautiful living.
+                Discover timeless pieces that make
+                every corner feel like home.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Explore</h3>
+            <a href="index.html">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#collections">Collections</a>
+            <a href="#about">About</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Customer Service</h3>
+            <a href="orders.html">My Orders</a>
+            <a href="checkout.html">Checkout</a>
+            <a href="#cart">Shopping Cart</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Stay Connected</h3>
+            <p>Follow us for inspiration and beautiful living.</p>
+            <p>Email: hello@velora.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 VELORA. All Rights Reserved.</p>
+        <p>Designed with elegance.</p>
+    </div>
+
+</footer>
+
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VELORA | Checkout</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CHECKOUT HEADER -->
+
+    <header class="main-header">
+
+        <div class="logo">
+            <a href="index.html">VELORA</a>
+        </div>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="index.html">Continue Shopping</a>
+            <a href="orders.html">My Orders</a>
+        </nav>
+
+    </header>
+
+
+    <!-- CHECKOUT PAGE -->
+
+    <main class="checkout-page">
+
+        <div class="checkout-heading">
+
+            <p class="section-subtitle">ALMOST YOURS</p>
+
+            <h1>Checkout</h1>
+
+            <p>Complete your details to place your order.</p>
+
+        </div>
+
+
+        <div class="checkout-container">
+
+
+            <!-- CUSTOMER DETAILS -->
+
+            <section class="checkout-details">
+
+                <h2>Delivery Information</h2>
+
+                <form id="checkoutForm">
+
+                    <div class="form-group">
+
+                        <label for="customerName">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="customerName"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customerEmail">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="customerEmail"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customerPhone">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="customerPhone"
+                            placeholder="Enter your phone number"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customerAddress">
+                            Delivery Address
+                        </label>
+
+                        <textarea
+                            id="customerAddress"
+                            placeholder="Enter your complete address"
+                            rows="4"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customerCity">
+                            City
+                        </label>
+
+                        <input
+                            type="text"
+                            id="customerCity"
+                            placeholder="Enter your city"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customerPincode">
+                            PIN Code
+                        </label>
+
+                        <input
+                            type="text"
+                            id="customerPincode"
+                            placeholder="Enter your PIN code"
+                            required
+                        >
+
+                    </div>
+
+                </form>
+
+            </section>
+
+
+            <!-- ORDER SUMMARY -->
+
+            <section class="checkout-summary">
+
+                <h2>Order Summary</h2>
+
+                <div id="checkoutItems">
+                    <!-- Products will appear here -->
+                </div>
+
+                <div class="summary-row">
+
+                    <span>Subtotal</span>
+
+                    <span id="checkoutSubtotal">₹0</span>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>Delivery</span>
+
+                    <span id="checkoutDelivery">₹0</span>
+
+                </div>
+
+
+                <div class="summary-row checkout-total">
+
+                    <strong>Total</strong>
+
+                    <strong id="checkoutTotal">₹0</strong>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    form="checkoutForm"
+                    id="placeOrderButton">
+
+                    Place Order
+
+                </button>
+
+            </section>
+
+        </div>
+        <!-- ORDER CONFIRMATION -->
+
+        <section class="order-confirmation" id="orderConfirmation" hidden>
+
+            <div class="confirmation-content">
+
+                <div class="success-icon">
+                    &#10003;
+                </div>
+
+                <h2>Thank You for Your Order!</h2>
+
+                <p>Your order has been placed successfully.</p>
+
+                <p class="order-number">
+                    Order Number:
+                    <strong id="orderNumber"></strong>
+                </p>
+
+                <p>
+                    We appreciate your shopping with VELORA.
+                </p>
+
+                <a href="index.html" class="continue-shopping">
+                    Continue Shopping
+                </a>
+
+            </div>
+
+        </section>
+    </main>
+<script src="checkout.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VELORA | My Orders</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="main-header">
+
+        <div class="logo">
+            <a href="index.html">VELORA</a>
+        </div>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="index.html#shop">Shop</a>
+        </nav>
+
+    </header>
+
+
+    <!-- ORDER HISTORY -->
+
+    <main class="orders-page">
+
+        <div class="orders-heading">
+
+            <p class="section-subtitle">YOUR VELORA JOURNEY</p>
+
+            <h1>My Orders</h1>
+
+            <p>View the orders you have placed with us.</p>
+
+        </div>
+
+
+        <!-- ORDERS WILL APPEAR HERE -->
+
+        <div id="ordersContainer"></div>
+
+
+        <!-- EMPTY ORDERS MESSAGE -->
+
+        <div id="emptyOrders" hidden>
+
+            <h2>No Orders Yet</h2>
+
+            <p>Your order history will appear here.</p>
+
+            <a href="index.html" class="continue-shopping">
+                Explore Products
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <script src="orders.js"></script>
+
+</body>
+
+</html>
